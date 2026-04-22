@@ -47,7 +47,7 @@ A fine-tuned [distilbert-base-uncased](https://huggingface.co/distilbert-base-un
 
 ### Direct Use
 
-This model can be used directly for binary sentiment classification of English text — particularly movie or product reviews. Input any review and the model returns a Positive or Negative label with a confidence score.
+This model can be used directly for binary sentiment classification of English text, particularly movie or product reviews. Input any review and the model returns a Positive or Negative label with a confidence score.
 
 ### Downstream Use
 
@@ -143,8 +143,8 @@ Fine-tuning DistilBERT improves over the classical baseline by **+4.2 percentage
 
 ## Bias, Risks, and Limitations
 
-- Trained on movie reviews — performance may degrade on other review domains
-- Binary classification only — cannot express neutral or mixed sentiment
+- Trained on movie reviews, performance may degrade on other review domains
+- Binary classification only, cannot express neutral or mixed sentiment
 - May reflect biases present in the IMDb dataset (e.g. genre or demographic skew in reviewer population)
 - Short or ambiguous reviews may produce low-confidence predictions
 
