@@ -1,0 +1,15 @@
+# Model weights (too large for GitHub)
+*.bin
+*.safetensors
+*.pth
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Results
+results/
